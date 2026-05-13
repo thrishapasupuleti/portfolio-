@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    background-color: #f0f2f5;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: navy;
+}
+
+h2 {
+    color: darkred;
+}
